@@ -7,7 +7,11 @@ author_profile: true
 
 You can also find my articles on <u><a href="https://scholar.google.com/citations?user=kPsUy9IAAAAJ&hl=en">my Google Scholar profile</a>.</u>
 
-N.B. &dagger; indicates equal author contribution
+N.B. &dagger; indicates equal author contribution, &Dagger; indicates corresponding authorship
+
+1. **Carbon-Monoxide-Mediated Cascading Surface Atom Ejection from the Au(111)-Herringbone Reconstruction**
+
+     **L. Kavalsky&Dagger;** and M. Mavrikakis&Dagger;. *ACS Catal.*, 2026 (in press) [[link](https://doi.org/10.1021/acscatal.6c07467)]
 
 1. **Adsorption of CO on gold: effect of coverage and surface deformations**
 
